@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Home Page";
+    var r = Convert.ToDouble(ViewData["random"]);
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    @DateTime.Now.ToString("D")
+    @{
+        if(r>0.5){
+            <p style="background-color:red">@ViewData["random"]</p>
+        }
+        else{
+            <p>@ViewData["random"]</p>
+        }
+    }
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>

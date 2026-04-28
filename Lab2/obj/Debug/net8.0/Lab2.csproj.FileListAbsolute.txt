@@ -1,0 +1,14 @@
+/home/student/Dokumenty/Lab2/bin/Debug/net8.0/Lab2
+/home/student/Dokumenty/Lab2/bin/Debug/net8.0/Lab2.deps.json
+/home/student/Dokumenty/Lab2/bin/Debug/net8.0/Lab2.runtimeconfig.json
+/home/student/Dokumenty/Lab2/bin/Debug/net8.0/Lab2.dll
+/home/student/Dokumenty/Lab2/bin/Debug/net8.0/Lab2.pdb
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.AssemblyInfoInputs.cache
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.AssemblyInfo.cs
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.csproj.CoreCompileInputs.cache
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.dll
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/refint/Lab2.dll
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.pdb
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/Lab2.genruntimeconfig.cache
+/home/student/Dokumenty/Lab2/obj/Debug/net8.0/ref/Lab2.dll

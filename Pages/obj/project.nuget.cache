@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "p9+rb9VMVik=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Yanoosh\\Documents\\Visual Studio Code\\Lab4\\Lab4\\Lab4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Yanoosh\\.nuget\\packages\\magick.net-q8-anycpu\\14.9.1\\magick.net-q8-anycpu.14.9.1.nupkg.sha512",
+    "C:\\Users\\Yanoosh\\.nuget\\packages\\magick.net.core\\14.9.1\\magick.net.core.14.9.1.nupkg.sha512"
+  ],
+  "logs": []
+}
